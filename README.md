@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hey there! 👋
 
-<!--
-**shachi2511/shachi2511** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a CS student who experiments with projects to explore what purposes technology can serve - from games and problem-solving tools to research-based projects that could create real impact.
 
-Here are some ideas to get you started:
+Currently working on a **Material-Based Sustainability Analyzer** and drawn to ideas that work on sustainability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+AI fascinates me, and I love staying up with new research, inventions, and experiments in tech.
+
+### What I'm up to
+- 🔬 Building projects that solve real problems
+- 🌱 Exploring sustainability through technology
+- 🤖 Following AI research and developments
+- 📚 Always learning something new
+
+---
+*Check out my repositories to see what I've been building*
